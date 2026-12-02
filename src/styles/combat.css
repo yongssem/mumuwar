@@ -232,3 +232,13 @@
 @media (prefers-reduced-motion: reduce) {
   .battle-pause, .launch-go, .launch-grades button, .battle-route i, .fever-track i { transition: none; }
 }
+
+.launch-updates { margin-top: 8px; padding: 9px 0; color: var(--combat-ink); font-size: 13px; text-decoration: underline; text-underline-offset: 4px; }
+.launch-updates:focus-visible, .launch-updates-dialog button:focus-visible { outline: 2px solid var(--combat-gold); outline-offset: 3px; }
+.launch-updates-dialog { width: min(420px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); margin: auto; padding: 22px; overflow: auto; border: 1px solid var(--combat-gold); border-radius: 14px; background: var(--bg-primary); color: var(--combat-ink); }
+.launch-updates-dialog::backdrop { background: #070b10bb; }
+.launch-updates-dialog h2 { margin: 0 0 15px; font-size: 22px; font-weight: 800; }
+.launch-updates-dialog dt { margin-top: 12px; color: var(--combat-gold); font-weight: 700; }
+.launch-updates-dialog dd { margin: 4px 0 0; font-size: 14px; line-height: 1.6; }
+.launch-updates-dialog form { display: flex; justify-content: flex-end; margin-top: 18px; }
+.launch-updates-dialog button { min-width: 70px; min-height: 40px; padding: 6px 15px; border: 1px solid var(--combat-gold); border-radius: 8px; font-weight: 700; }
